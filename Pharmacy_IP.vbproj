@@ -11,6 +11,8 @@
     <RootNamespace>Pharmacy</RootNamespace>
     <AssemblyName>Pharmacy</AssemblyName>
     <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
     <ApplicationIcon>logo.ico</ApplicationIcon>
     <IsWebBootstrapper>false</IsWebBootstrapper>
     <FileUpgradeFlags>
