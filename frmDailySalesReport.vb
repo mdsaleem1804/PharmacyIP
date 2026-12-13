@@ -2,7 +2,7 @@ Imports System.Data.SqlClient
 Public Class frmDailySalesReport
     Dim totalAmount As String = 0
     Private Sub frmDailySalesReport_Load(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles MyBase.Load
-        LoadDailySalesData("SELECT BillDate,ProductName,SUM(Qty)as Qty FROM [PharmacyDB].[dbo].[DrugSlipDetails]  where BillDate ='" & dtpFromDate.Text & "' GROUP BY ProductName,BillDate order by ProductName", 2)
+        LoadDailySalesData("SELECT BillDate,ProductName,SUM(Qty)as Qty FROM [InPatient_PharmcyDB].[dbo].[DrugSlipDetails]  where BillDate ='" & dtpFromDate.Text & "' GROUP BY ProductName,BillDate order by ProductName", 2)
     End Sub
     Private Sub LoadDailySalesData(ByVal xQry As String, ByVal xFieldId As Integer)
         Dim da As New SqlDataAdapter(xQry, con)
@@ -27,7 +27,7 @@ Public Class frmDailySalesReport
     End Sub
 
     Private Sub btnView_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles btnFromAndToDateView.Click
-        LoadDailySalesData("SELECT ProductName,SUM(Qty)as Qty FROM [PharmacyDB].[dbo].[DrugSlipDetails]  where BillDate >='" & dtpFromDate.Text & "'  and BillDate <='" & dtpToDate.Text & "' GROUP BY ProductName order by ProductName", 1)
+        LoadDailySalesData("SELECT ProductName,SUM(Qty)as Qty FROM [InPatient_PharmcyDB].[dbo].[DrugSlipDetails]  where BillDate >='" & dtpFromDate.Text & "'  and BillDate <='" & dtpToDate.Text & "' GROUP BY ProductName order by ProductName", 1)
     End Sub
 
     Private Sub btnExcel_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles btnExcel.Click
@@ -74,6 +74,6 @@ Public Class frmDailySalesReport
     End Sub
 
     Private Sub btnSummaryView_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles btnFromDateView.Click
-        LoadDailySalesData("SELECT BillDate,ProductName,SUM(Qty)as Qty FROM [PharmacyDB].[dbo].[DrugSlipDetails]  where BillDate ='" & dtpFromDate.Text & "' GROUP BY ProductName,BillDate order by ProductName", 2)
+        LoadDailySalesData("SELECT BillDate,ProductName,SUM(Qty)as Qty FROM [InPatient_PharmcyDB].[dbo].[DrugSlipDetails]  where BillDate ='" & dtpFromDate.Text & "' GROUP BY ProductName,BillDate order by ProductName", 2)
     End Sub
 End Class

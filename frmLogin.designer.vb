@@ -165,9 +165,9 @@ Partial Class frmLogin
         Me.Label4.ForeColor = System.Drawing.Color.Blue
         Me.Label4.Location = New System.Drawing.Point(402, 201)
         Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(168, 26)
+        Me.Label4.Size = New System.Drawing.Size(171, 26)
         Me.Label4.TabIndex = 9
-        Me.Label4.Text = "V: 24/OCT/2026"
+        Me.Label4.Text = "V: 03/NOV/2026"
         '
         'GlassButton1
         '

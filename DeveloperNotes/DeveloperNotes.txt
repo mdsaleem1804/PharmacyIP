@@ -1,3 +1,27 @@
+
+All the changes are commited
+
+Refer feature branches
+
+Pharmacy IP Code - https://github.com/lakshospital/PharmacyIP
+
+_______________________________________________________________________
+
+Changes As on 24/Oct/2026
+
+OT Template Report changes
+
+5701 - 23/Oct CASHLESS AH
+5702 - 23/Oct CASHLESS AH POW
+
+OR CaseType='CASHLESS AH'
+OR CaseType='CASHLESS AH POW'
+
+It will ask the password for Sql server -
+
+password is lhs2
+
+
 _______________________________________________________________________
 Changes As on 7/FEB/2026
 

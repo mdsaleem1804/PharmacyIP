@@ -234,6 +234,8 @@ OR CaseType='ORTHO'
 OR CaseType='LAP HYSTRECTOMY'
 OR CaseType='LAP OVARIAN CYST'
 OR CaseType='OPEN OVARIAN CYST'
+OR CaseType='CASHLESS AH'
+OR CaseType='CASHLESS AH POW'
 ) and Status&lt;&gt;'C'
 GROUP BY BillNo, BillDate, PatientID, PatientName, DrName, CaseType,IncidentDate
 ORDER BY BillNo</CommandText>
