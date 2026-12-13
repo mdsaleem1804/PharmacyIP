@@ -1539,11 +1539,11 @@ Partial Public Class dsDrugSlipBetweenDate
             MyBase.Columns.Add(Me.columnCancelDate)
             Me.columnUserName = New Global.System.Data.DataColumn("UserName", GetType(String), Nothing, Global.System.Data.MappingType.Element)
             MyBase.Columns.Add(Me.columnUserName)
-            Me.columnDrName.MaxLength = 50
+            Me.columnDrName.MaxLength = 200
             Me.columnPatientID.MaxLength = 50
-            Me.columnPatientName.MaxLength = 50
+            Me.columnPatientName.MaxLength = 200
             Me.columnCaseType.MaxLength = 50
-            Me.columnProductName.MaxLength = 50
+            Me.columnProductName.MaxLength = 200
             Me.columnBatchNo.MaxLength = 50
             Me.columnInvoiceNo.MaxLength = 50
             Me.columnUserName.MaxLength = 50
@@ -2116,9 +2116,9 @@ Partial Public Class dsDrugSlipBetweenDate
             MyBase.Columns.Add(Me.columnPatientID)
             Me.columnPatientName = New Global.System.Data.DataColumn("PatientName", GetType(String), Nothing, Global.System.Data.MappingType.Element)
             MyBase.Columns.Add(Me.columnPatientName)
-            Me.columnProductName.MaxLength = 50
+            Me.columnProductName.MaxLength = 200
             Me.columnPatientID.MaxLength = 50
-            Me.columnPatientName.MaxLength = 50
+            Me.columnPatientName.MaxLength = 200
         End Sub
         
         <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
@@ -2624,11 +2624,11 @@ Partial Public Class dsDrugSlipBetweenDate
             MyBase.Columns.Add(Me.columnLastPrint)
             Me.columnCash = New Global.System.Data.DataColumn("Cash", GetType(String), Nothing, Global.System.Data.MappingType.Element)
             MyBase.Columns.Add(Me.columnCash)
-            Me.columnDrName.MaxLength = 50
+            Me.columnDrName.MaxLength = 200
             Me.columnPatientID.MaxLength = 50
-            Me.columnPatientName.MaxLength = 50
+            Me.columnPatientName.MaxLength = 200
             Me.columnCaseType.MaxLength = 50
-            Me.columnProductName.MaxLength = 50
+            Me.columnProductName.MaxLength = 200
             Me.columnBatchNo.MaxLength = 50
             Me.columnInvoiceNo.MaxLength = 50
             Me.columnStatus.MaxLength = 1

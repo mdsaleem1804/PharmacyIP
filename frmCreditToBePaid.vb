@@ -30,12 +30,12 @@ Public Class frmCreditToBePaid
 
         Dim drugDataSource = New ReportDataSource("DataSet1_DrugSlipDetails", DataSet1.DrugSlipDetails.DefaultView)
         Me.ReportViewer1.LocalReport.DataSources.Add(drugDataSource)
-        lc.DataSources.Add(New ReportDataSource("DataSet1_DrugSlipDetails", DataSet1.DrugSlipDetails))
-        lc.DataSources.Add(New ReportDataSource("DataSet1_PaymentHistory", DataSet1.PaymentHistory))
+        lc.DataSources.Add(New ReportDataSource("DataSet1_DrugSlipDetails", CType(DataSet1.DrugSlipDetails, DataTable)))
+        lc.DataSources.Add(New ReportDataSource("DataSet1_PaymentHistory", CType(DataSet1.PaymentHistory, DataTable)))
 
 
 
-        lc.DataSources.Add(New ReportDataSource("DataSet1_PaymentHistory", DataSet1.PaymentHistory))
+        lc.DataSources.Add(New ReportDataSource("DataSet1_PaymentHistory", CType(DataSet1.PaymentHistory, DataTable)))
         Dim paymentHistory = New ReportDataSource("DataSet1_PaymentHistory", DataSet1.PaymentHistory.DefaultView)
         Me.ReportViewer1.LocalReport.DataSources.Add(paymentHistory)
 
